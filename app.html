@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CShare - Secure LAN File Sharing</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          sans-serif;
+        margin: 0;
+        padding: 0;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: #fff;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .container {
+        text-align: center;
+        max-width: 600px;
+        padding: 40px 20px;
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 20px;
+        backdrop-filter: blur(10px);
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+      }
+      h1 {
+        font-size: 2.5rem;
+        margin-bottom: 10px;
+        font-weight: 300;
+      }
+      p {
+        font-size: 1.1rem;
+        margin-bottom: 30px;
+        opacity: 0.9;
+      }
+      .download-btn {
+        display: inline-block;
+        padding: 15px 40px;
+        background: #fff;
+        color: #667eea;
+        text-decoration: none;
+        border-radius: 50px;
+        font-weight: 600;
+        font-size: 1.2rem;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+        box-shadow: 0 4px 15px rgba(255, 255, 255, 0.2);
+      }
+      .download-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(255, 255, 255, 0.3);
+      }
+      .features {
+        display: flex;
+        justify-content: space-around;
+        margin-top: 40px;
+        gap: 20px;
+      }
+      .feature {
+        text-align: center;
+        flex: 1;
+      }
+      .feature h3 {
+        margin-bottom: 5px;
+      }
+      footer {
+        margin-top: 40px;
+        opacity: 0.7;
+        font-size: 0.9rem;
+      }
+      @media (max-width: 600px) {
+        .features {
+          flex-direction: column;
+        }
+        h1 {
+          font-size: 2rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>CShare</h1>
+      <p>
+        Secure, effortless file sharing over your local network. Generate a
+        code, share instantly—no accounts needed.
+      </p>
+
+      <a
+        href="./CShare - SEA INC Setup 1.0.0.exe"
+        class="download-btn"
+        download
+      >
+        Download CShare (Windows)
+      </a>
+
+      <div class="features">
+        <div class="feature">
+          <h3>🔒 Secure Codes</h3>
+          <p>
+            Unique session codes ensure only the right receiver gets your files.
+          </p>
+        </div>
+        <div class="feature">
+          <h3>⚡ Fast LAN</h3>
+          <p>
+            Transfers up to 1GB directly on your network—no internet required.
+          </p>
+        </div>
+        <div class="feature">
+          <h3>📱 Simple</h3>
+          <p>One-click select, share, and receive. Works on Windows & Mac.</p>
+        </div>
+      </div>
+
+      <footer>
+        &copy; 2025 CShare. Made with ❤️ for seamless sharing. | From SEA Inc
+      </footer>
+    </div>
+  </body>
+</html>
